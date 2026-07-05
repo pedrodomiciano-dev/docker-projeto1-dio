@@ -15,14 +15,8 @@ Clone o repositório:
 
 git clone <URL_DO_REPOSITORIO>
 
-Entre na pasta:
+Entre na pasta: cd docker-projeto1
 
-cd docker-projeto1
+Execute: docker compose up -d
 
-Execute:
-
-docker compose up -d
-
-Acesse no navegador:
-
-http://localhost
+Acesse no navegador: http://localhost
